@@ -160,7 +160,7 @@ Deals are loaded into a per-tenant schema `hubspot_deals_<hubId>`, table `hubspo
 
 `id` (PK), `dealname`, `amount`, `dealstage`, `pipeline`, `dealtype`, `closedate`, `createdate`, `hs_lastmodifieddate`, `hubspot_owner_id`, `description`, `hs_object_id`, `archived`, `raw_properties`, and metadata `_extracted_at`, `_scan_id`, `_tenant_id`, `_source_service`, `_page_number`.
 
-Full schema (types, indexes, multi-tenant strategy): see [`docs/DATABASE-DESIGN-DOCS.md`](docs/DATABASE-DESIGN-DOCS.md).
+Full schema (types, indexes, multi-tenant strategy): see [`docs/database-schema.md`](docs/database-schema.md).
 
 ### Verify extraction in PostgreSQL
 
@@ -180,9 +180,9 @@ The DLT resource saves checkpoints (cursor + records processed) periodically, on
 
 ## Documentation
 
-- [`docs/INTEGRATION-DOCS.md`](docs/INTEGRATION-DOCS.md) — HubSpot CRM v3 deals API integration (endpoints, auth, pagination, rate limits).
-- [`docs/DATABASE-DESIGN-DOCS.md`](docs/DATABASE-DESIGN-DOCS.md) — PostgreSQL schema, type mapping, indexes, multi-tenant isolation.
-- [`docs/APi-DOCS.md`](docs/APi-DOCS.md) — this service's REST API reference.
+- [`docs/api-integration.md`](docs/api-integration.md) — HubSpot CRM v3 deals API integration (endpoints, auth, pagination, rate limits).
+- [`docs/database-schema.md`](docs/database-schema.md) — PostgreSQL schema, type mapping, indexes, multi-tenant isolation.
+- [`docs/api-documentation.md`](docs/api-documentation.md) — this service's REST API reference.
 
 ---
 
