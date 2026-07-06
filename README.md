@@ -200,5 +200,5 @@ The DLT resource saves checkpoints (cursor + records processed) periodically, on
 ---
 
 ## License
-
+> Built on the DLT Generator template from: https://github.com/Glynac-AI/Backend-Tools-and-assessment and Customized for HubSpot Deals.
 Provided as part of a backend assessment. See repository for details.
