@@ -1,0 +1,17 @@
+﻿{
+    "status":  "healthy",
+    "timestamp":  "2026-07-06T10:55:08.737763",
+    "service":  "hubspot_deals_pipeline_dev",
+    "pipeline":  {
+                     "pipeline_name":  "hubspot_deals_extraction",
+                     "destination_type":  "postgres",
+                     "source_type":  "hubspot_deals",
+                     "database_health":  {
+                                             "healthy":  true,
+                                             "timestamp":  1783335308.7285917,
+                                             "database":  "hubspot_deals_data_dev",
+                                             "host":  "postgres_dev"
+                                         },
+                     "supports_checkpoints":  true
+                 }
+}

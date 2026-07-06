@@ -1,0 +1,14 @@
+﻿      id      |            dealname             | amount |       dealstage       |         closedate          
+--------------+---------------------------------+--------+-----------------------+----------------------------
+ 334067259120 | Acme Corp ΓÇô Starter Package     |   5000 | qualifiedtobuy        | 2026-07-31 07:38:45.277+00
+ 334065814218 | Globex ΓÇô Growth Plan            |  25000 | presentationscheduled | 2026-07-31 07:42:35.477+00
+ 334070105801 | Initech ΓÇô Platform License      |  50000 | closedwon             | 2026-07-31 07:43:24.439+00
+ 334476625633 | Umbrella ΓÇô Enterprise Rollout   |  75000 | closedlost            | 2026-07-31 07:44:31.977+00
+ 334061455081 | Stark Industries ΓÇô Custom Build | 100000 | presentationscheduled | 2026-07-31 07:45:08.9+00
+(5 rows)
+
+ count 
+-------
+     5
+(1 row)
+

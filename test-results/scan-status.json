@@ -1,0 +1,70 @@
+﻿{
+    "success":  true,
+    "data":  {
+                 "scanId":  "hubspot-deals-scan-001",
+                 "organizationId":  "246685005",
+                 "type":  "deal",
+                 "status":  "completed",
+                 "startTime":  "2026-07-06T09:49:15.838460+00:00",
+                 "endTime":  "2026-07-06T09:49:17.692260+00:00",
+                 "lastHeartbeat":  "2026-07-06T09:49:17.365794+00:00",
+                 "recordsExtracted":  5,
+                 "errorMessage":  null,
+                 "config":  {
+                                "auth":  "Z0FBQUFBQnFTM29ieWtNS2UyaVJvbnpXR0EzNk5JanRmRExxaXhRSV9ncTI3dzBUQmNZYzhzSmY2cmZpLWNlTGttdWZXSXl2ZzhLUml2eXNxZ2RudTVlOHc1aDA3UDc5aWUwTjg2ZUpDVHpKZXVFbXhkQ2ctb3ZOYzJGTU5pZk56emFnTVAzcldpcS1JRXZVOG5BZ05DYXRwRjFJcHl1emhRPT0=",
+                                "filters":  {
+                                                "properties":  [
+                                                                   "dealname",
+                                                                   "amount",
+                                                                   "dealstage",
+                                                                   "pipeline",
+                                                                   "dealtype",
+                                                                   "closedate",
+                                                                   "createdate",
+                                                                   "hs_lastmodifieddate",
+                                                                   "hubspot_owner_id",
+                                                                   "description"
+                                                               ],
+                                                "includeArchived":  false
+                                            },
+                                "type":  [
+                                             "deal"
+                                         ]
+                            },
+                 "metadata":  {
+                                  "pipeline_name":  "hubspot_deals_extraction",
+                                  "destination":  "postgres",
+                                  "dataset_name":  "hubspot_deals_246685005",
+                                  "source_type":  "hubspot_deals",
+                                  "extraction_summary":  {
+                                                             "total_records":  5
+                                                         },
+                                  "completed_at":  "2026-07-06T09:49:17.663368+00:00"
+                              },
+                 "duration":  1.8538,
+                 "checkpointInfo":  {
+                                        "latestCheckpoint":  {
+                                                                 "id":  1,
+                                                                 "job_id":  "hubspot-deals-scan-001",
+                                                                 "createdAt":  "2026-07-06T09:49:17.355706+00:00",
+                                                                 "phase":  "main_data_completed",
+                                                                 "recordsProcessed":  5,
+                                                                 "totalEstimated":  null,
+                                                                 "cursor":  null,
+                                                                 "pageNumber":  1,
+                                                                 "batchSize":  100,
+                                                                 "lastProcessedId":  null,
+                                                                 "lastProcessedTimestamp":  null,
+                                                                 "checkpoint_data":  {
+                                                                                         "completion_status":  "success",
+                                                                                         "total_pages":  1,
+                                                                                         "final_total":  5,
+                                                                                         "service":  "hubspot_deals"
+                                                                                     },
+                                                                 "progress_percentage":  null
+                                                             },
+                                        "progress":  null,
+                                        "lastCheckpointAt":  "2026-07-06T09:49:17.355706+00:00"
+                                    }
+             }
+}

@@ -1,0 +1,35 @@
+# ===== Secrets / credentials =====
+.env
+.env.*
+!.env.example
+*.token
+secrets.toml
+.dlt/secrets.toml
+
+# ===== DLT local state / pipeline working dir =====
+.dlt/
+!.dlt/config.toml
+*.duckdb
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ===== Docker volumes (if mapped locally) =====
+pgdata/
